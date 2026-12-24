@@ -1,1 +1,0 @@
-# white-dwarf-mass-radius-analysis
