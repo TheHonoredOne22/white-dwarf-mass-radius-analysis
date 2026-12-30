@@ -1,0 +1,31 @@
+name,binary_type,mass_msun,mass_uncertainty_msun,radius_rsun,radius_uncertainty_rsun,teff_K,teff_uncertainty_K,mass_determination_method,radius_determination_method,source
+CSS 21357,eclipsing,0.6579,0.0097,0.01221,0.00046,15909,285,Radial velocities and eclipse modelling,Eclipse light-curve modelling,"Parsons et al. (2017); Romero et al. (2019), Table 4"
+GK Vir,eclipsing,0.5618,0.0142,0.01700,0.00030,50000,673,Radial velocities and eclipse modelling,Eclipse light-curve modelling,"Parsons et al. (2017); Romero et al. (2019), Table 4"
+NN Ser,eclipsing,0.5354,0.0117,0.02080,0.00020,63000,3000,Radial velocities and eclipse modelling,Eclipse light-curve modelling,"Parsons et al. (2017); Romero et al. (2019), Table 4"
+QS Vir,eclipsing,0.7816,0.0130,0.01068,0.00007,14220,350,Radial velocities and eclipse modelling,Eclipse light-curve modelling,"Parsons et al. (2017); Romero et al. (2019), Table 4"
+J0024+1745,eclipsing,0.5340,0.0090,0.01398,0.00070,8272,580,Radial velocities and eclipse modelling,Eclipse light-curve modelling,"Parsons et al. (2017); Romero et al. (2019), Table 4"
+J0138−0016,eclipsing,0.5290,0.0100,0.01310,0.00030,3570,100,Radial velocities and eclipse modelling,Eclipse light-curve modelling,"Parsons et al. (2017); Romero et al. (2019), Table 4"
+J0314+0206,eclipsing,0.5967,0.0088,0.01597,0.00022,46783,7706,Radial velocities and eclipse modelling,Eclipse light-curve modelling,"Parsons et al. (2017); Romero et al. (2019), Table 4"
+J0121+1744,eclipsing,0.5338,0.0038,0.01401,0.00032,10644,1721,Radial velocities and eclipse modelling,Eclipse light-curve modelling,"Parsons et al. (2017); Romero et al. (2019), Table 4"
+J1123−1155,eclipsing,0.6050,0.0079,0.01278,0.00037,10210,87,Radial velocities and eclipse modelling,Eclipse light-curve modelling,"Parsons et al. (2017); Romero et al. (2019), Table 4"
+J1307+2156,eclipsing,0.6098,0.0031,0.01207,0.00061,8500,500,Radial velocities and eclipse modelling,Eclipse light-curve modelling,"Parsons et al. (2017); Romero et al. (2019), Table 4"
+V471 Tau,eclipsing,0.8400,0.0500,0.01070,0.00070,34500,1000,Radial velocities and eclipse modelling,Eclipse light-curve modelling,"Parsons et al. (2017); Romero et al. (2019), Table 4"
+40 Eridani B,visual,0.573,0.018,0.01308,0.00020,17200,110,Dynamical orbital mass,"Photometry, parallax, and atmosphere modelling",Mason et al. (2017); Bond et al. (2017)
+Sirius B,visual,1.018,0.011,0.008098,0.000046,25369,46,Dynamical orbital mass,"Photometry, parallax, and atmosphere modelling",Bond et al. (2017)
+Procyon B,visual,0.592,0.006,0.01232,0.00032,7740,50,Dynamical orbital mass,"Photometry, parallax, and atmosphere modelling",Bond et al. (2015); Provencal et al. (2002); Bond et al. (2017)
+Stein 2051 B,astrometric_microlensing,0.675,0.051,0.0114,0.0004,7122,181,Astrometric microlensing,"Photometry, distance, and atmosphere modelling",Sahu et al. (2017); Bond et al. (2017)
+CSS 080502,eclipsing,0.4756,0.0036,0.01749,0.00028,17838,482,Radial velocities and eclipse modelling,Eclipse light-curve modelling,Parsons et al. (2017)
+CSS 09704,eclipsing,0.4164,0.0356,0.02521,0.00170,29969,679,Radial velocities and eclipse modelling,Eclipse light-curve modelling,Parsons et al. (2017)
+CSS 40190,eclipsing,0.4817,0.0077,0.01578,0.00039,14901,731,Radial velocities and eclipse modelling,Eclipse light-curve modelling,Parsons et al. (2017)
+CSS 41177A,eclipsing,0.3780,0.0230,0.02224,0.00041,22497,60,Radial velocities and eclipse modelling,Eclipse light-curve modelling,Bours et al. (2014); Parsons et al. (2017)
+CSS 41177B,eclipsing,0.3160,0.0110,0.02066,0.00042,11864,281,Radial velocities and eclipse modelling,Eclipse light-curve modelling,Bours et al. (2014); Parsons et al. (2017)
+RR Cae,eclipsing,0.4475,0.0015,0.01568,0.00009,7540,175,Radial velocities and eclipse modelling,Eclipse light-curve modelling,Parsons et al. (2017)
+SDSS J0106−0014,eclipsing,0.4406,0.0144,0.01747,0.00083,13957,531,Radial velocities and eclipse modelling,Eclipse light-curve modelling,Parsons et al. (2017)
+SDSS J0110+1326,eclipsing,0.4656,0.0091,0.01840,0.00036,24569,385,Radial velocities and eclipse modelling,Eclipse light-curve modelling,Parsons et al. (2017)
+SDSS J0857+0342,eclipsing,0.5140,0.0490,0.02470,0.00080,37400,400,Radial velocities and eclipse modelling,Eclipse light-curve modelling,Parsons et al. (2012a); Parsons et al. (2017)
+SDSS J1028+0931,eclipsing,0.4146,0.0036,0.01768,0.00020,12221,765,Radial velocities and eclipse modelling,Eclipse light-curve modelling,Parsons et al. (2017)
+SDSS J1210+3347,eclipsing,0.4150,0.0100,0.01590,0.00050,6000,200,Radial velocities and eclipse modelling,Eclipse light-curve modelling,Pyrzas et al. (2012); Parsons et al. (2017)
+SDSS J1212−0123,eclipsing,0.4393,0.0022,0.01680,0.00030,17707,35,Radial velocities and eclipse modelling,Eclipse light-curve modelling,Parsons et al. (2012b); Parsons et al. (2017)
+SDSS J1329+1230,eclipsing,0.3916,0.0234,0.01800,0.00052,12491,312,Radial velocities and eclipse modelling,Eclipse light-curve modelling,Parsons et al. (2017)
+SDSS J2235+1428,eclipsing,0.3977,0.0220,0.01975,0.00050,20837,773,Radial velocities and eclipse modelling,Eclipse light-curve modelling,Parsons et al. (2017)
+WD 1333+005,eclipsing,0.4356,0.0016,0.01570,0.00036,7740,73,Radial velocities and eclipse modelling,Eclipse light-curve modelling,Parsons et al. (2017)
